@@ -1,1 +1,1 @@
-print ('Hello from my python project!')
+print("Hello from my python project!")
